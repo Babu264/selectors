@@ -1,0 +1,18 @@
+body{
+    background-color: gray;
+}h1{
+    text-transform: capitalize;
+    background-color: #ffe6e6 ;
+    color: darkred;
+}div a {
+    color: green;
+}
+#inner{
+    background-color: #fff4cc;
+    color: yellow;
+}
+.one{
+    color: rgb(65, 64, 64);
+} #footer{
+    color: rgb(66, 64, 64);
+}
